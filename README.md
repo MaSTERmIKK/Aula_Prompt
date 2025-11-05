@@ -1,2 +1,2 @@
 # Aula_Prompt
-Qui c'è la descrizione
+Qui troverete le slide. 
